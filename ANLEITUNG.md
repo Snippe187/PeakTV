@@ -1,6 +1,6 @@
 # PeakTV – Bedienung
 
-Stand: 30.11.2026 · PeakTV V.14 · PeakTV Cast (Box) V.4 · PeakTV Cast (PC) V.5 · PeakTV Remote (Handy) V.2
+Stand: 30.11.2026 · PeakTV V.17 · PeakTV Cast (Box) V.6 · PeakTV Cast (PC) V.5 · PeakTV Remote (Handy) V.2
 
 ## Die wichtigsten Griffe
 | Was | So geht's |
@@ -43,6 +43,11 @@ Stand: 30.11.2026 · PeakTV V.14 · PeakTV Cast (Box) V.4 · PeakTV Cast (PC) V.
 - Handy und Box müssen im selben Heimnetz sein, die Box muss wach sein.
 - Übertragen wird unverschlüsselt im Heimnetz. Nur in einem Netz nutzen, dem du vertraust.
 
+## Updates
+**Einstellungen → Nach PeakTV-Update suchen.** Angeboten werden neue Versionen von PeakTV und PeakTV Cast.
+Eintrag antippen, dann **Installieren** und **Fertig**. Die Updates kommen von
+https://github.com/Snippe187/PeakTV/releases.
+
 ## Wichtig
 - **WLAN der Box aus lassen.** Mit WLAN schaltet die Box das LAN-Kabel ab.
 - Samsung DeX/Miracast braucht WLAN und geht deshalb nicht gleichzeitig mit dem LAN.
@@ -62,10 +67,14 @@ Stand: 30.11.2026 · PeakTV V.14 · PeakTV Cast (Box) V.4 · PeakTV Cast (PC) V.
 - PC-Programm: `pc\build.cmd`.
 - Der Root-Dienst (Tasten, Fernbedienung) läuft aus `/system/priv-app/PeakTV.apk`. Nach Änderungen an
   `InputDaemon.kt` oder `KeyboardWatcher.kt` diese Datei ersetzen (vorher sichern) und neu starten.
+- **Neue Version veröffentlichen:** Versionsnummer in `build.gradle.kts` erhöhen, `clean` bauen und eine
+  GitHub-Veröffentlichung mit `PeakTV-V.<n>.apk` und/oder `PeakTV-Cast-V.<n>.apk` anlegen (Namen genau so).
+  Die neueste Veröffentlichung muss jede App enthalten, die ein Update anbieten soll.
+- **Signaturschlüssel:** Updates nimmt die Box nur an, wenn sie mit demselben Schlüssel gebaut sind
+  (`%USERPROFILE%\.android\debug.keystore`, Kopie in `backup\`). Nie veröffentlichen, zusätzlich sichern.
+- Zertifikate für Updates: `launcher/src/main/res/raw/`. Ändert GitHub seinen Aussteller, dort ergänzen.
 - Prüfskripte: `scripts\test\`. Sicherungen: `backup\`.
 - Die Skripte `scripts\start-daemon.ps1` und `scripts\02-install-system.ps1` sind veraltet.
 
 ## Noch offen
-- **Updates über GitHub:** Die Box kann GitHub jetzt verschlüsselt ansprechen (Conscrypt), kennt aber die
-  nötigen Zertifikate nicht. Dazu kommt das Anlegen des Repositorys. Beides machen wir gemeinsam.
 - Droid-Deck-Knöpfe einrichten.
