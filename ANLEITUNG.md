@@ -34,6 +34,11 @@ Stand: 30.11.2026 · PeakTV V.17 · PeakTV Cast (Box) V.6 · PeakTV Cast (PC) V.
 | `--spiegeln` | Bildschirm spiegeln |
 | `--trennen` | Verbindung beenden |
 
+### Droid Deck
+Im Profil **PeakTV** liegen **TV Spiegeln**, **TV Erweitern** und **TV Trennen**.
+- Ein älteres, noch offenes PeakTV-Cast-Fenster (bis V.4) vorher schließen.
+- Nach einer neuen PC-Version `scripts\droiddeck-knoepfe.ps1` erneut ausführen (startet Droid Deck neu).
+
 ## Handy
 1. `PeakTV-Remote-V.2.apk` (liegt im PeakTV-Ordner) aufs Handy kopieren und installieren.
 2. Am Fernseher **PeakTV Cast** öffnen, mit der Handy-Kamera den **QR-Code** scannen, „Koppeln“.
@@ -77,4 +82,4 @@ https://github.com/Snippe187/PeakTV/releases.
 - Die Skripte `scripts\start-daemon.ps1` und `scripts\02-install-system.ps1` sind veraltet.
 
 ## Noch offen
-- Droid-Deck-Knöpfe einrichten.
+- Handy-App auf einem echten Handy testen.

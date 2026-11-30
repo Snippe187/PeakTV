@@ -19,3 +19,4 @@ scripts/start-daemon.ps1
 scripts/02-install-system.ps1
 scripts/test/profil.py
 scripts/test/pc_befehle.ps1
+pc/droiddeck/
