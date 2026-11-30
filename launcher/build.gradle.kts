@@ -9,9 +9,9 @@ android {
         applicationId = "de.peaktv.launcher"
         minSdk = 19
         targetSdk = 19
-        versionCode = 16
+        versionCode = 17
         ndk { abiFilters += "armeabi-v7a" } // the box; keeps the TLS library small
-        versionName = "V.16"
+        versionName = "V.17"
     }
     buildTypes {
         release { isMinifyEnabled = true; isShrinkResources = true

@@ -9,8 +9,8 @@ android {
         applicationId = "de.peaktv.cast"
         minSdk = 19
         targetSdk = 19
-        versionCode = 5
-        versionName = "V.5"
+        versionCode = 6
+        versionName = "V.6"
     }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_1_8; targetCompatibility = JavaVersion.VERSION_1_8 }
     kotlinOptions { jvmTarget = "1.8" }

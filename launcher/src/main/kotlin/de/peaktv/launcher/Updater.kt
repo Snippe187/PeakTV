@@ -81,7 +81,7 @@ object Updater {
                 // external storage: the system installer cannot read the app's private folder
                 val f = File(act.getExternalFilesDir(null) ?: act.cacheDir, "update.apk")
                 Net.open(u.url, act).inputStream.use { i -> f.outputStream().use { o -> i.copyTo(o) } }
-                ui { act.startActivity(Intent(Intent.ACTION_VIEW).setDataAndType(Uri.fromFile(f), "application/vnd.android.package-archive")) }
+                ui { try { shown?.dismiss() } catch (e: Exception) {}; act.startActivity(Intent(Intent.ACTION_VIEW).setDataAndType(Uri.fromFile(f), "application/vnd.android.package-archive")) }
             } catch (e: Exception) {
                 android.util.Log.w("PeakTVUpdate", e)
                 msg(act, "Download fehlgeschlagen: ${e.message}")
