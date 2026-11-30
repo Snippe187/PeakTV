@@ -1,0 +1,21 @@
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+backup/
+# lokal: Fremdprogramme, fertige Pakete, private Notizen
+tools/
+*.apk
+*.exe
+*.keystore
+CLAUDE.md
+BLOAT_CANDIDATES.md
+design/*.png
+design/*.mp4
+design/*.zip
+design/bootanim/
+scripts/start-daemon.ps1
+scripts/02-install-system.ps1
+scripts/test/profil.py
+scripts/test/pc_befehle.ps1
